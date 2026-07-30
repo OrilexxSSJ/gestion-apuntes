@@ -1,0 +1,120 @@
+/* ==========================================================================
+   Componente: Tarjeta de Inicio de Sesión (Estilo de la Imagen)
+   ========================================================================== */
+
+/* Fondo general de la página (aplícalo a la etiqueta body o contenedor padre) */
+/* body {
+  background-color: #111827 !important;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+} */
+
+/* Tarjeta contenedora del Login (Cuadro gris oscuro central) */
+.login-container {
+  max-width: 26rem; /* Ancho controlado de la tarjeta */
+  margin: 8rem auto; /* Centrado vertical y horizontal */
+  background-color: #1f2937; /* Fondo de la tarjeta (gris oscuro) */
+  padding: 2.5rem; /* Espaciado interno generoso */
+  border-radius: 0.75rem; /* Bordes redondeados sutiles */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.05); /* Borde sutil superior */
+}
+
+/* Título principal "Inicio de Sesión" */
+.login-title {
+  display: block;
+  font-size: 1.5rem; /* Grande y destacado */
+  font-weight: 700; /* Negrita firme */
+  color: #ffffff;
+  text-align: center; /* Centrado como en la foto */
+  margin-bottom: 2rem;
+}
+
+/* Contenedores de cada grupo de campo */
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+/* Etiquetas "Usuario:" y "Contraseña:" */
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #9ca3af; /* Color gris claro/atenuado de la imagen */
+  margin-bottom: 0.5rem;
+}
+
+/* Envolvedor del input (Maneja el borde gris e iconos integrados) */
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  border-radius: 0.375rem;
+  background-color: rgba(255, 255, 255, 0.03); /* Fondo ligeramente más oscuro */
+  padding-left: 0.75rem;
+  border: 1px solid #4b5563; /* Borde gris de los campos */
+  height: 2.75rem; /* Altura cómoda idéntica a la imagen */
+  transition: border-color 0.15s ease-in-out;
+}
+
+.input-wrapper:focus-within {
+  border-color: #6366f1; /* Cambio de borde al hacer foco */
+}
+
+/* Iconos integrados (Añade etiquetas de icono si vas a usarlos como la imagen) */
+.input-icon {
+  color: #9ca3af;
+  margin-right: 0.5rem;
+  flex-shrink: 0;
+}
+
+/* Campo de entrada de texto (Input) */
+.form-input {
+  display: block;
+  width: 100%;
+  background: transparent; /* Transparente para usar el fondo del wrapper */
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  color: #ffffff;
+}
+
+/* Color del texto sugerido (Placeholder) */
+.form-input::placeholder {
+  color: #6b7280; /* Gris apagado para los textos "practicante" y "12345" */
+}
+
+/* Botón de Iniciar Sesión (Verde degradado) */
+.btn-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 3rem; /* Botón alto y fácil de pulsar */
+  margin-top: 1.5rem;
+  border-radius: 0.375rem;
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%); /* Degradado verde */
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-submit:hover {
+  opacity: 0.9; /* Efecto sutil al pasar el mouse */
+}
+
+/* Enlace opcional "¿Olvidaste tu contraseña?" */
+.forgot-password {
+  display: block;
+  text-align: center;
+  margin-top: 1.25rem;
+  font-size: 0.875rem;
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  color: #ffffff;
+}

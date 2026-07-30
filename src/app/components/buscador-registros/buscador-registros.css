@@ -1,0 +1,49 @@
+/* ==========================================================================
+   Componente: Buscador de Registros (Estilo de la Imagen)
+   ========================================================================== */
+
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 100%; /* Ocupa el ancho completo alineado con las tarjetas */
+  max-width: 48rem; /* Ancho máximo sugerido para el buscador */
+  height: 2.8rem; /* Altura idéntica a la de tu imagen */
+  background-color: #1e2530; /* Gris azulado oscuro de la imagen */
+  border: 1px solid #334155; /* Borde sutil */
+  border-radius: 0.5rem; /* Bordes suavemente redondeados */
+  padding-left: 0.875rem; /* Espacio para que el icono no esté pegado */
+  box-sizing: border-box;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Efecto de enfoque cuando el usuario interactúa con el buscador */
+.search-container:focus-within {
+  border-color: #3b82f6; /* Borde azul de enfoque */
+  box-shadow: 0 0 0 1px #3b82f6;
+}
+
+/* Icono de Lupa interno */
+.search-icon {
+  color: #64748b; /* Color gris tenue del icono en la imagen */
+  font-size: 1rem;
+  margin-right: 0.625rem; /* Separación exacta entre la lupa y el texto */
+  flex-shrink: 0;
+}
+
+/* Campo de entrada de texto (Input) */
+.search-input {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent; /* Permite ver el fondo gris del contenedor */
+  border: none;
+  outline: none; /* Elimina la línea azul nativa del navegador */
+  font-size: 0.95rem;
+  color: #ffffff; /* Texto de escritura blanco */
+}
+
+/* Color del texto de sugerencia (Placeholder) */
+.search-input::placeholder {
+  color: #64748b; /* Mismo gris tenue para el texto "Buscar por nombre..." */
+  opacity: 1;
+}

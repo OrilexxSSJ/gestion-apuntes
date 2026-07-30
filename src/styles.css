@@ -1,3 +1,65 @@
 /* You can add global styles to this file, and also import other style files */
 
-@import 'tailwindcss';
+@import "tailwindcss";
+
+/* 1. Fondo general de la aplicación */
+body {
+  background-color: #0f1219 !important;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* 2. Contenedor que empuja el contenido hacia la derecha del menú lateral */
+.main-content-layout {
+  margin-left: 16rem !important; /* Espacio libre idéntico al ancho del menú */
+  padding: 2.5rem !important;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+/* 3. Evita que las tarjetas se fusionen en una sola franja azul gigante */
+.tarjeta-container-list {
+  display: flex !important;
+  flex-direction: column !important; /* Las alinea una abajo de la otra */
+  gap: 1.25rem !important; /* Espacio de separación entre tarjetas */
+  margin-top: 1.5rem !important;
+  margin-bottom: 2rem !important;
+  width: 100% !important;
+}
+
+/* 4. Tarjeta de registro individual */
+.tarjeta {
+  background-color: #1e2530 !important; /* Gris azulado de la tarjeta */
+  border: 1px solid rgba(255, 255, 255, 0.03) !important;
+  border-radius: 0.75rem !important;
+  padding: 1.5rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.5rem !important;
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+/* Tipografía interna de las tarjetas */
+.tarjeta p {
+  color: #94a3b8 !important;
+  font-size: 0.95rem !important;
+  margin: 0 !important;
+}
+.tarjeta p:first-child, .tarjeta p strong {
+  color: #ffffff !important;
+  font-size: 1.1rem !important;
+  font-weight: 600 !important;
+}
+
+h2 {
+  color: #ffffff;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+

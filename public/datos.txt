@@ -1,0 +1,171 @@
+[
+  {
+    "id": 1,
+    "categoria": "wifi",
+    "nombre": "Red Oficina Piso 1",
+    "usuario": "",
+    "clave": "clave-prueba-123",
+    "direccion": "",
+    "notas": "Router ubicado en recepción"
+  },
+  {
+    "id": 2,
+    "categoria": "wifi",
+    "nombre": "Red Invitados",
+    "usuario": "",
+    "clave": "invitado2026",
+    "direccion": "",
+    "notas": ""
+  },
+  {
+    "id": 3,
+    "categoria": "administradores",
+    "nombre": "Panel de Control AWS",
+    "usuario": "admin_sistema",
+    "clave": "admin123",
+    "direccion": "https://amazon.com",
+    "notas": "Acceso principal para infraestructura en la nube"
+  },
+  {
+    "id": 4,
+    "categoria": "administradores",
+    "nombre": "Administrador de Base de Datos",
+    "usuario": "db_root",
+    "clave": "gerente2005",
+    "direccion": "192.168.1.50:5432",
+    "notas": "Credenciales exclusivas para mantenimiento del servidor PostgreSQL"
+  },
+  {
+    "id": 5,
+    "categoria": "administradores",
+    "nombre": "Consola del Host Local (CPanel)",
+    "usuario": "super_user",
+    "clave": "EEASA1287",
+    "direccion": "https://miempresa.com",
+    "notas": "Renovación de certificados SSL y gestión de subdominios"
+  },
+  {
+    "id": 6,
+    "categoria": "servidores",
+    "nombre": "Servidor de Producción Linux",
+    "usuario": "ubuntu",
+    "clave": "ssh-key-prod-2026",
+    "direccion": "10.0.0.15",
+    "notas": "Acceso SSH principal al backend de la aplicación"
+  },
+  {
+    "id": 7,
+    "categoria": "servidores",
+    "nombre": "Servidor NAS (Almacenamiento)",
+    "usuario": "storage_admin",
+    "clave": "NasSecurePass!99",
+    "direccion": "192.168.1.100",
+    "notas": "Respaldo de archivos locales y copias de seguridad semanales"
+  },
+  {
+    "id": 8,
+    "categoria": "servidores",
+    "nombre": "Servidor de Pruebas (Staging)",
+    "usuario": "deploy_user",
+    "clave": "Stag-Test-456!",
+    "direccion": "10.0.0.20",
+    "notas": "Entorno espejo para probar nuevas funciones antes de lanzar"
+  },
+  {
+    "id": 9,
+    "categoria": "nas",
+    "nombre": "NAS Respaldos Contabilidad",
+    "usuario": "nas_contable",
+    "clave": "ContPass2026!",
+    "direccion": "192.168.1.110",
+    "notas": "Almacenamiento exclusivo para estados financieros y facturación"
+  },
+  {
+    "id": 10,
+    "categoria": "nas",
+    "nombre": "NAS Multimedia y Recursos",
+    "usuario": "nas_media",
+    "clave": "MediaShared#99",
+    "direccion": "192.168.1.115",
+    "notas": "Repositorio de videos, imágenes corporativas y plantillas de diseño"
+  },
+  {
+    "id": 11,
+    "categoria": "weblogic",
+    "nombre": "Consola de Administración WebLogic",
+    "usuario": "weblogic_admin",
+    "clave": "WlS_Admin2026!",
+    "direccion": "http://10.0.1",
+    "notas": "Consola del servidor de aplicaciones principal para el despliegue de EAR/WAR"
+  },
+  {
+    "id": 12,
+    "categoria": "weblogic",
+    "nombre": "Servidor Gestionado (Managed Server) - Finanzas",
+    "usuario": "wl_monitor",
+    "clave": "FinMonWls#2026",
+    "direccion": "10.0.1.51:7003",
+    "notas": "Instancia dedicada a los servicios web del módulo financiero"
+  },
+  {
+    "id": 13,
+    "categoria": "correos",
+    "nombre": "Correo Corporativo Principal (Google Workspace)",
+    "usuario": "contacto@miempresa.com",
+    "clave": "GgWp_Corp#2026",
+    "direccion": "https://google.com",
+    "notas": "Cuenta administradora de los correos de la organización"
+  },
+  {
+    "id": 14,
+    "categoria": "correos",
+    "nombre": "Servidor de Correo Saliente (SMTP)",
+    "usuario": "notificaciones@miempresa.com",
+    "clave": "SmtpSecure$77",
+    "direccion": "://miempresa.com",
+    "notas": "Credenciales utilizadas por la aplicación Angular/Backend para enviar alertas automáticas"
+  },
+  {
+    "id": 15,
+    "categoria": "instrucciones",
+    "nombre": "Manual de Despliegue en Producción",
+    "usuario": "",
+    "clave": "",
+    "direccion": "https://miempresa.com",
+    "notas": "Pasos detallados para ejecutar los scripts de compilación y actualizar el servidor WebLogic sin caída de servicio"
+  },
+  {
+    "id": 16,
+    "categoria": "instrucciones",
+    "nombre": "Protocolo de Respaldos Críticos",
+    "usuario": "operador_backups",
+    "clave": "Manual_Secure_2026!",
+    "direccion": "10.0.0.150/docs/politicas",
+    "notas": "Instrucciones obligatorias para verificar la integridad de las copias almacenadas en el NAS cada fin de mes"
+  },
+  {
+    "id": 17,
+    "categoria": "despliegues",
+    "nombre": "Pipeline de CI/CD (GitHub Actions)",
+    "usuario": "deploy_runner",
+    "clave": "ghp_TokenSeguro2026",
+    "direccion": "https://github.com",
+    "notas": "Automatización encargada de compilar el proyecto Angular y subir los artefactos"
+  },
+  {
+    "id": 18,
+    "categoria": "despliegues",
+    "nombre": "Consola de Orquestación (Jenkins)",
+    "usuario": "jenkins_admin",
+    "clave": "Jnk_Prod_Sec#44",
+    "direccion": "http://10.0.1.60:8080",
+    "notas": "Herramienta secundaria para despliegues manuales en entornos locales de prueba"
+  },
+  {
+    "id": 100,
+    "categoria": "usuarios",
+    "nombre": "Practicante Demo",
+    "usuario": "practicante",
+    "clave": "12345"
+  }
+]

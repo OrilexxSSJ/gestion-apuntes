@@ -1,0 +1,236 @@
+/* ==========================================================================
+   Componente: Botones de Gestión (Agregar, Editar, Eliminar)
+   ========================================================================== */
+
+/* Estructura común para los botones de control */
+.btn-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20%; /* w-1/5 */
+  height: 2.5rem; /* Ajuste cómodo para clics */
+  margin-top: 1.5rem; /* mt-6 */
+  margin-right: 0.5rem; /* Pequeño espacio entre botones alternos */
+  border-radius: 0.375rem; /* rounded-md */
+  padding: 0.25rem 0.5rem; /* px-2 py-1 */
+  font-size: 0.875rem; /* text-xs ajustado para legibilidad */
+  font-weight: 500; /* font-medium */
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Variante: Botón Azul (Agregar) */
+.btn-control-blue {
+  background-color: rgba(96, 165, 250, 0.1); /* bg-blue-400/10 */
+  color: #60a5fa; /* text-blue-400 */
+  box-shadow: inset 0 0 0 1px rgba(59, 130, 246, 0.2); /* inset-ring-blue-500/20 */
+}
+.btn-control-blue:hover {
+  background-color: #1d4ed8; /* hover:bg-blue-700 */
+  color: #ffffff;
+}
+
+/* Variante: Botón Verde (Editar) */
+.btn-control-green {
+  background-color: rgba(74, 222, 128, 0.1); /* bg-green-400/10 */
+  color: #4ade80; /* text-green-400 */
+  box-shadow: inset 0 0 0 1px rgba(34, 197, 94, 0.2); /* inset-ring-green-500/20 */
+}
+.btn-control-green:hover {
+  background-color: #15803d; /* hover:bg-green-700 */
+  color: #ffffff;
+}
+
+/* Variante: Botón Rojo (Eliminar) */
+.btn-control-red {
+  background-color: rgba(248, 113, 113, 0.1); /* bg-red-400/10 */
+  color: #f87171; /* text-red-400 */
+  box-shadow: inset 0 0 0 1px rgba(239, 68, 68, 0.2); /* inset-ring-green-500/20 */
+}
+.btn-control-red:hover {
+  background-color: #b91c1c; /* hover:bg-red-700 */
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   Componente: Ventana Emergente / Modal (Formularios internos)
+   ========================================================================== */
+
+/* Contenedor flexible del formulario dentro del modal */
+.modal-form-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* gap-4 */
+  padding-top: 0.75rem; /* pt-3 */
+}
+
+/* Caja de cada campo (Label + Input) */
+.modal-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem; /* gap-1.5 */
+}
+
+/* Etiquetas del modal */
+.modal-form-label {
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 500; /* font-medium */
+  color: #cbd5e1; /* text-slate-300 */
+}
+
+/* Entrada de datos en las ventanas modales */
+.modal-form-input {
+  width: 100%; /* w-full */
+  padding: 0.625rem; /* p-2.5 */
+  background-color: #1e293b; /* bg-white-900 / adaptado a pizarra oscura */
+  color: #ffffff; /* text-white */
+  border: 1px solid #334155; /* border-slate-700 */
+  border-radius: 0.5rem; /* rounded-lg */
+  outline: none;
+  transition: box-shadow 0.15s, border-color 0.15s;
+}
+
+.modal-form-input:focus {
+  border-color: #3b82f6; /* focus:ring-blue-500 */
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+/* Variación para inputs deshabilitados/lectura (Modales de eliminación) */
+.modal-form-input[readonly] {
+  background-color: #0f172a;
+  color: #94a3b8;
+  border-color: #1e293b;
+  cursor: not-allowed;
+}
+
+/* ==========================================================================
+   Componente: Contenedor de Búsqueda Integrada (ID + Botón Morado)
+   ========================================================================== */
+
+/* 1. Fuerza la alineación horizontal correcta */
+.search-id-wrapper {
+  display: flex !important;
+  flex-direction: row !important; /* Coloca uno al lado del otro */
+  align-items: flex-end !important; /* Alinea el botón perfectamente con el input */
+  gap: 0.75rem !important; /* Separa el input del botón */
+  background-color: rgba(15, 23, 42, 0.5);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #334155;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 2. Hace que el contenedor del input use el espacio disponible sin aplastar al botón */
+.search-id-wrapper .modal-form-group {
+  flex: 1 1 auto !important; /* Permite que el input sea responsivo */
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+/* ==========================================================================
+   Componente: Pie de Modal (Footer y Acciones del Formulario)
+   ========================================================================== */
+
+/* Contenedor del pie del modal (Footer) para agrupar los botones de acción */
+.modal-footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+}
+
+/* Botón de Cancelar / Cerrar */
+.btn-modal-cancel {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  background-color: #475569 !important; /* Gris pizarra */
+  color: #ffffff !important;
+  border: none !important;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-modal-cancel:hover {
+  background-color: #334155 !important;
+}
+
+/* Botón de Confirmar Guardar / Editar (Verde sólido) */
+.btn-modal-save {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  background-color: #16a34a !important; /* Verde */
+  color: #ffffff !important;
+  border: none !important;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-modal-save:hover {
+  background-color: #166534 !important; /* Oscurece al pasar el mouse */
+}
+
+/* Botón de Confirmar Eliminar (Rojo sólido) */
+.btn-modal-delete {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  background-color: #dc2626 !important; /* Rojo */
+  color: #ffffff !important;
+  border: none !important;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-modal-delete:hover {
+  background-color: #991b1b !important; /* Oscurece al pasar el mouse */
+}
+
+/* Botón de Confirmar Agregar (Azul sólido) */
+.btn-modal-add {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  background-color: #3b82f6 !important; /* Azul */
+  color: #ffffff !important;
+  border: none !important;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-modal-add:hover {
+  background-color: #1d4ed8 !important; /* Oscurece al pasar el mouse */
+}
+
+/* Botón pequeño para buscar por ID dentro de los modales */
+.btn-modal-search {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+  height: 2.6rem !important;
+  padding: 0 1.25rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  border-radius: 0.375rem !important;
+  background-color: #401c69 !important; /* Tu color Morado forzado */
+  color: #ffffff !important;
+  border: none !important;
+  cursor: pointer !important;
+  margin: 0 !important;
+  transition: background-color 0.2s;
+}
+
+.btn-modal-search:hover {
+  background-color: #ac70f0 !important; /* Tu color Morado Claro forzado */
+}
+

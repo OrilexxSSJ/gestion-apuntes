@@ -1,0 +1,19 @@
+<div class="main-content-layout">
+    <h2>Correos Institucionales</h2>
+
+    <app-buscador-registros [(texto)]="textoBuscar$"></app-buscador-registros>
+    <!-- <input type="text" placeholder="Buscar por el nombre" [value]="textoBuscar$()" (input)="textoBuscar$.set($any($event.target).value)" > -->
+    <div class="tarjeta-container-list">
+        @for(r of registros$(); track r.id){
+            <div class="tarjeta" >
+            <p><strong>{{ r.nombre }}</strong></p>
+            <p>Clave: {{ r.clave }}</p>
+            @if (r.notas) {
+                <p>Notas: {{ r.notas }}</p>
+            }
+            </div>
+        }
+    </div>
+
+    <app-formulario-registro [categoriaActual]="'correos'"></app-formulario-registro>
+</div>

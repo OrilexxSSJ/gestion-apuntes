@@ -1,0 +1,133 @@
+<p-dialog 
+  header="Formulario de Ingreso de Registro" 
+  [visible]="modalActivo === 'agregar'" 
+  (visibleChange)="onDialogVisibleChange($event)"
+  appendTo="body"
+  [modal]="true" 
+  [closable]="true"
+  [breakpoints]="{ '960px': '75vw', '576px': '90vw' }" 
+  [style]="{ width: '450px' }"
+  draggable="false" 
+  resizable="false">
+  
+  <div class="modal-form-flex">
+    <div class="modal-form-group">
+      <label class="modal-form-label">Nombre:</label>
+      <input type="text" [(ngModel)]="nombre" placeholder="Josué" class="modal-form-input" required>
+    </div>
+    <div class="modal-form-group">
+      <label class="modal-form-label">Usuario:</label>
+      <input type="text" [(ngModel)]="usuario" placeholder="Estudiante" class="modal-form-input">
+    </div>
+    <div class="modal-form-group">
+      <label class="modal-form-label">Clave:</label>
+      <input type="password" [(ngModel)]="clave" placeholder="ESPOCH1234" class="modal-form-input">
+    </div>
+    <div class="modal-form-group">
+      <label class="modal-form-label">Dirección:</label>
+      <input type="text" [(ngModel)]="direccion" placeholder="Ambato" class="modal-form-input">
+    </div>
+    <div class="modal-form-group">
+      <label class="modal-form-label">Notas:</label>
+      <input type="text" [(ngModel)]="notas" placeholder="Servicio comunitario" class="modal-form-input">
+    </div>
+  </div>
+
+  <ng-template pTemplate="footer">
+    <div class="modal-footer-actions">
+      <button type="button" pButton (click)="modalActivo = null" class="btn-modal-cancel">Cancelar</button>
+      <button type="button" pButton (click)="guardarRegistro()" class="btn-modal-add">Guardar Registro</button>
+    </div>
+  </ng-template>
+</p-dialog>
+
+
+<p-dialog 
+  header="Formulario para Editar Registros" 
+  [visible]="modalActivo === 'editar'" 
+  (visibleChange)="onDialogVisibleChange($event)"
+  appendTo="body"
+  [modal]="true" 
+  [closable]="true"
+  [breakpoints]="{ '960px': '75vw', '576px': '90vw' }" 
+  [style]="{ width: '450px' }"
+  draggable="false" 
+  resizable="false">
+  
+  <div class="modal-form-group">
+    <div class="flex flex-col gap-3">
+      <div class="modal-form-group">
+        <label class="modal-form-label">Nombre:</label>
+        <input type="text" [(ngModel)]="nombre" placeholder="Josué" class="modal-form-input" required>
+      </div>
+      <div class="modal-form-group">
+        <label class="modal-form-label">Usuario:</label>
+        <input type="text" [(ngModel)]="usuario" placeholder="Estudiante" class="modal-form-input">
+      </div>
+      <div class="modal-form-group">
+        <label class="modal-form-label">Clave:</label>
+        <input type="password" [(ngModel)]="clave" placeholder="ESPOCH1234" class="modal-form-input">
+      </div>
+      <div class="modal-form-group">
+        <label class="modal-form-label">Dirección:</label>
+        <input type="text" [(ngModel)]="direccion" placeholder="Ambato" class="modal-form-input">
+      </div>
+      <div class="modal-form-group">
+        <label class="modal-form-label">Notas:</label>
+        <input type="text" [(ngModel)]="notas" placeholder="Servicio comunitario" class="modal-form-input">
+      </div>
+    </div>
+  </div>
+
+  <ng-template pTemplate="footer">
+    <div class="modal-footer-actions">
+      <button type="button" pButton (click)="modalActivo = null" class="btn-modal-cancel">Cancelar</button>
+      <button type="button" pButton (click)="guardarRegistro()" class="btn-modal-save">Guardar Registro</button>
+    </div>
+  </ng-template>
+</p-dialog>
+
+<p-dialog 
+  header="Formulario para Eliminar Registros" 
+  [visible]="modalActivo === 'eliminar'" 
+  (visibleChange)="onDialogVisibleChange($event)"
+  appendTo="body"
+  [modal]="true" 
+  [closable]="true"
+  [breakpoints]="{ '960px': '75vw', '576px': '90vw' }" 
+  [style]="{ width: '450px' }"
+  draggable="false" 
+  resizable="false">
+  
+  <div class="modal-form-flex">
+    <div class="flex flex-col gap-3 opacity-75">
+      <div class="modal-form-group">
+        <label class="modal-form-label">Nombre:</label>
+        <input type="text" [(ngModel)]="nombre" readonly class="modal-form-input">
+      </div>
+      <div class="modal-form-group">
+        <label class="modal-form-label">Usuario:</label>
+        <input type="text" [(ngModel)]="usuario" readonly class="modal-form-input">
+      </div>
+      <div class="modal-form-group">
+        <label class="modal-form-label">Clave:</label>
+        <input type="password" [(ngModel)]="clave" readonly class="modal-form-input">
+      </div>
+      <div class="modal-form-group">
+        <label class="modal-form-label">Dirección:</label>
+        <input type="text" [(ngModel)]="direccion" readonly class="modal-form-input">
+      </div>
+      <div class="modal-form-group">
+        <label class="modal-form-label">Notas:</label>
+        <input type="text" [(ngModel)]="notas" readonly class="modal-form-input">
+      </div>
+    </div>
+  </div>
+
+  <ng-template pTemplate="footer">
+    <div class="modal-footer-actions">
+      <button type="button" pButton (click)="modalActivo = null" class="btn-modal-cancel">Cancelar</button>
+      <button type="button" pButton (click)="eliminarRegistro()" class="btn-modal-delete">Eliminar Registro</button>
+    </div>
+  </ng-template>
+</p-dialog>

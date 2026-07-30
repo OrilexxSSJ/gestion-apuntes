@@ -1,0 +1,141 @@
+<nav class="sidebar-container">
+    
+    <!-- Bloque Superior: Enlaces de Navegación -->
+    <div class="sidebar-menu">
+      
+      <!-- Enlace Activo (Ejemplo WiFi) -->
+      <a routerLink="/wifi" routerLinkActive="sidebar-link-active" class="sidebar-link">
+        <i class="pi pi-wifi sidebar-icon"></i> <!-- Icono de ejemplo (ej. PrimeIcons o SVG) -->
+        <span>WiFi</span>
+      </a>
+
+      <a routerLink="/administradores" routerLinkActive="sidebar-link-active" class="sidebar-link">
+        <i class="pi pi-users sidebar-icon"></i>
+        <span>Administradores</span>
+      </a>
+
+      <a routerLink="/servidores" routerLinkActive="sidebar-link-active" class="sidebar-link">
+        <i class="pi pi-server sidebar-icon"></i>
+        <span>Servidores</span>
+      </a>
+
+      <a routerLink="/nas" routerLinkActive="sidebar-link-active" class="sidebar-link">
+        <i class="pi pi-database sidebar-icon"></i>
+        <span>NAS</span>
+      </a>
+
+      <a routerLink="/weblogic" routerLinkActive="sidebar-link-active" class="sidebar-link">
+        <i class="pi pi-cloud sidebar-icon"></i>
+        <span>WebLogic</span>
+      </a>
+
+      <a routerLink="/correos" routerLinkActive="sidebar-link-active" class="sidebar-link">
+        <i class="pi pi-envelope sidebar-icon"></i>
+        <span>Correos Institucionales</span>
+      </a>
+
+      <a routerLink="/instrucciones" routerLinkActive="sidebar-link-active" class="sidebar-link">
+        <i class="pi pi-file sidebar-icon"></i>
+        <span>Instrucciones de Base de Datos</span>
+      </a>
+
+      <a routerLink="/despliegues" routerLinkActive="sidebar-link-active" class="sidebar-link">
+        <i class="pi pi-folder sidebar-icon"></i>
+        <span>Despliegues</span>
+      </a>
+
+    </div>
+
+    <!-- Bloque Inferior: Perfil de Usuario y Botón de Salida -->
+    <div class="sidebar-profile">
+      <div class="profile-info">
+        <!-- <img src="assets/avatar-admin.png" alt="Admin" class="profile-img" /> -->
+        <div class="profile-texts">
+          <span class="profile-name">Prácticante</span>
+          <span class="profile-role">Cerrar Sesión</span>
+        </div>
+      </div>
+      
+      <!-- Botón con icono de encendido/apagado para salir -->
+      <button type="button" (click)="cerrarSesion()" class="btn-logout-icon" title="Cerrar Sesión">
+        <i class="pi pi-power-off sidebar-icon"></i>
+      </button>
+    </div>
+    
+    <button type="button" class="btn-save-changes" (click)="guardarCambios()">Guardar cambios</button>
+
+
+  </nav>
+<!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+<!-- <nav class="navbar-conteiner">
+  <div class="navbar-inner">
+    <div class="navbar-flex">
+      <div class="mobile-button-wrapper"> -->
+        <!-- Mobile menu button-->
+        <!-- <button type="button" command="--toggle" commandfor="mobile-menu" class="mobile-menu-btn">
+          <span class="mobile-menu-btn-spacer"></span>
+          <span class="screen-reader-only">Open main menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="menu-icon">
+            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="menu-icon">
+            <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="nav-content-wrapper">
+        <div class="logo-container"> -->
+          <!-- <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt="Your Company" class="h-8 w-auto" /> -->
+        <!-- </div>
+        <div class="desktop-menu">
+          <div class="links-container"> -->
+            <!-- Current: "bg-gray-950/50 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+            <!-- <a class="nav-link" routerLink="/wifi">WiFi</a>
+            <a class="nav-link" routerLink="/administradores">Administradores</a>
+            <a class="nav-link" routerLink="/servidores">Servidores</a>
+            <a class="nav-link" routerLink="/nas">NAS</a>
+            <a class="nav-link" routerLink="/weblogic">WebLogic</a>
+            <a class="nav-link" routerLink="/correos">Correos Institucionales</a>
+            <a class="nav-link" routerLink="/instrucciones">Instrucciones de Base de Datos</a>
+            <a class="nav-link" routerLink="/despliegues">Despliegues</a>
+            <button type="button" class=".logout-button" (click)="cerrarSesion()">Cerrar Sesión</button>
+          </div>
+        </div>
+      </div>
+      <div class="right-actions-container"> -->
+        <!-- <button type="button" class="relative rounded-full p-1 text-gray-400 hover:text-white focus:outline-2 focus:outline-offset-2 focus:outline-indigo-500">
+          <span class="absolute -inset-1.5"></span>
+          <span class="sr-only">View notifications</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+            <path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button> -->
+
+        <!-- Profile dropdown -->
+        <!-- <el-dropdown class="relative ml-3">
+          <button class="relative flex rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">
+            <span class="absolute -inset-1.5"></span>
+            <span class="sr-only">Open user menu</span>
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" class="size-8 rounded-full bg-gray-800 outline -outline-offset-1 outline-white/10" />
+          </button>
+
+          <el-menu anchor="bottom end" popover class="w-48 origin-top-right rounded-md bg-gray-800 py-1 outline -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
+            <a href="#" class="block px-4 py-2 text-sm text-gray-300 focus:bg-white/5 focus:outline-hidden">Your profile</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-300 focus:bg-white/5 focus:outline-hidden">Settings</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-300 focus:bg-white/5 focus:outline-hidden">Sign out</a>
+          </el-menu>
+        </el-dropdown> -->
+      <!-- </div>
+    </div>
+  </div> -->
+
+  <!-- <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+    <div class="space-y-1 px-2 pt-2 pb-3">
+      <a href="#" aria-current="page" class="block rounded-md bg-gray-950/50 px-3 py-2 text-base font-medium text-white">Dashboard</a>
+      <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Team</a>
+      <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Projects</a>
+      <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Calendar</a>
+    </div>
+  </el-disclosure> -->
+<!-- </nav> -->

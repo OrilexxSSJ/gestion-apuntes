@@ -1,0 +1,144 @@
+/* ==========================================================================
+   Componente: Navbar Lateral (Sidebar)
+   ========================================================================== */
+
+/* Contenedor principal que se fija a la izquierda de la pantalla */
+.sidebar-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 16rem; /* Ancho del menú completo */
+  background-color: #12141c; /* Fondo oscuro idéntico a la imagen */
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Separa los enlaces superiores del perfil inferior */
+  padding: 1rem 0.75rem;
+  box-sizing: border-box;
+}
+
+/* Contenedor de la lista de enlaces */
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* Espaciado vertical entre opciones */
+  width: 100%;
+}
+
+/* Enlace base / Opción del menú */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* Separa el icono del texto */
+  padding: 0.75rem 1rem;
+  color: #94a3b8; /* Gris atenuado por defecto */
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Efecto Hover sobre las opciones comunes */
+.sidebar-link:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+  color: #ffffff;
+}
+
+/* Clase para la opción activa (Ejemplo: WiFi seleccionado) */
+.sidebar-link-active {
+  background-color: #1e262f !important; /* Fondo gris azulado suave */
+  color: #4ade80 !important; /* Texto verde vibrante */
+}
+
+/* Los iconos dentro del menú */
+.sidebar-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Sección Inferior: Perfil del Administrador
+   ========================================================================== */
+
+.sidebar-profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Imagen del usuario en círculo */
+.profile-img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #1e293b;
+}
+
+/* Textos de identificación */
+.profile-texts {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-name {
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.profile-role {
+  color: #64748b;
+  font-size: 0.75rem;
+  margin-top: 0.1rem;
+}
+
+/* Botón de apagar / cerrar sesión */
+.btn-logout-icon {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.375rem;
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.btn-logout-icon:hover {
+  color: #ef4444; /* Cambia a rojo al pasar el cursor */
+  background-color: rgba(239, 68, 68, 0.05);
+}
+
+/* .btn-save-changes {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: none;
+  background: #0d6efd;
+  color: white;
+  cursor: pointer;
+  border-radius: 0.35rem;
+}
+
+.btn-save-changes:hover {
+  background: #0b5ed7;
+} */
